@@ -1,0 +1,1719 @@
+{
+  "exportedAt": "2026-12-09T10:12:30.725Z",
+  "content": {
+    "siteUrl": "https://swastaminteriors.com",
+    "company": {
+      "name": "Swastam Interiors",
+      "legalName": "Swastam Interiors LLP",
+      "tagline": "Rooted in Care. Built on Trust.",
+      "shortIntro": "Swastam Interiors LLP creates elegant, functional, and timeless residential and commercial interiors through innovative design and advanced manufacturing.",
+      "address": {
+        "line": "Edayar Industrial Area",
+        "city": "Kochi",
+        "region": "Kerala",
+        "postalCode": "683110",
+        "country": "IN",
+        "full": "Edayar Industrial Area, Kochi – 683110"
+      },
+      "phones": [
+        {
+          "display": "+91 98954 43222",
+          "tel": "+919895443222"
+        },
+        {
+          "display": "+91 97453 32274",
+          "tel": "+919745332274"
+        }
+      ],
+      "whatsapp": "919895443222",
+      "email": "info@swastaminteriors.com",
+      "instagram": {
+        "handle": "@swastaminteriors",
+        "url": "https://www.instagram.com/swastaminteriors/"
+      },
+      "mapsEmbed": "https://maps.google.com/maps?q=Edayar+Industrial+Area,+Kochi,+Kerala+683110&z=15&output=embed",
+      "mapsLink": "https://www.google.com/maps/search/?api=1&query=Edayar+Industrial+Area+Kochi+Kerala+683110",
+      "brochure": "/brochures/swastam-catalogue-2026.pdf",
+      "vision": "To create thoughtfully designed spaces that inspire better living.",
+      "mission": "To deliver beautifully crafted interiors with honesty, quality, and lasting value.",
+      "whatsappMessage": "",
+      "social": {
+        "instagram": "https://www.instagram.com/swastaminteriors/",
+        "instagramHandle": "@swastaminteriors"
+      },
+      "footer": {
+        "tagline": "Rooted in Care. Built on Trust.",
+        "taglineItalic": [
+          2,
+          5
+        ],
+        "copyright": "© {year} Swastam Interiors LLP. All rights reserved."
+      },
+      "headerCta": {
+        "label": "Let’s Discuss Your Project",
+        "link": "/contact/"
+      },
+      "logoDark": null,
+      "logoLight": null
+    },
+    "nav": {
+      "main": [
+        {
+          "to": "/",
+          "label": "Home",
+          "children": []
+        },
+        {
+          "to": "/about/",
+          "label": "About",
+          "children": []
+        },
+        {
+          "to": "/services/",
+          "label": "Services",
+          "children": []
+        },
+        {
+          "to": "/projects/",
+          "label": "Projects",
+          "children": []
+        },
+        {
+          "to": "/manufacturing/",
+          "label": "Manufacturing",
+          "children": []
+        },
+        {
+          "to": "/gallery/",
+          "label": "Gallery",
+          "children": []
+        },
+        {
+          "to": "/contact/",
+          "label": "Contact",
+          "children": []
+        }
+      ],
+      "secondary": [
+        {
+          "to": "/testimonials/",
+          "label": "Testimonials"
+        },
+        {
+          "to": "/blogs/",
+          "label": "Journal"
+        },
+        {
+          "to": "/faq/",
+          "label": "FAQ"
+        },
+        {
+          "to": "/careers/",
+          "label": "Careers"
+        }
+      ],
+      "legal": [
+        {
+          "to": "/privacy/",
+          "label": "Privacy Policy"
+        },
+        {
+          "to": "/terms/",
+          "label": "Terms & Conditions"
+        }
+      ],
+      "footerServices": [
+        {
+          "to": "/services/residential-interiors/",
+          "label": "Residential Interiors"
+        },
+        {
+          "to": "/services/modular-kitchens/",
+          "label": "Modular Kitchens"
+        },
+        {
+          "to": "/services/wardrobes/",
+          "label": "Wardrobes"
+        },
+        {
+          "to": "/services/commercial-interiors/",
+          "label": "Commercial Interiors"
+        },
+        {
+          "to": "/services/office-interiors/",
+          "label": "Office Interiors"
+        },
+        {
+          "to": "/services/turnkey-interior-solutions/",
+          "label": "Turnkey Interior Solutions"
+        }
+      ]
+    },
+    "seo": {
+      "siteName": "Swastam Interiors",
+      "titleSuffix": "Swastam Interiors",
+      "defaultDescription": "Swastam Interiors LLP — interior designers in Kochi with in-house manufacturing. Residential and commercial interiors, modular kitchens, wardrobes and turnkey design-to-installation projects.",
+      "defaultImage": "/images/brand/og-share.jpg",
+      "allowIndexing": true
+    },
+    "form": {
+      "enabled": true,
+      "submitLabel": "Send Enquiry",
+      "successMessage": "Thank you — your enquiry has reached our team. We’ll be in touch shortly to arrange a consultation.",
+      "fields": null,
+      "projectTypes": [
+        "Full Home Interiors",
+        "Modular Kitchen",
+        "Bedroom",
+        "Wardrobe",
+        "Living Room",
+        "Commercial Interiors",
+        "Office",
+        "Turnkey Project",
+        "Other"
+      ],
+      "propertyTypes": [
+        "Apartment",
+        "Villa / Independent house",
+        "Office",
+        "Showroom / Retail",
+        "Other"
+      ],
+      "budgetRanges": [
+        "Under ₹5 lakh",
+        "₹5 – 10 lakh",
+        "₹10 – 20 lakh",
+        "₹20 – 40 lakh",
+        "Above ₹40 lakh",
+        "Not sure yet"
+      ]
+    },
+    "home": {
+      "sectionOrder": [
+        "hero",
+        "villa",
+        "about",
+        "services",
+        "projects",
+        "manufacturing",
+        "process",
+        "why",
+        "testimonials",
+        "gallery",
+        "faq",
+        "cta"
+      ],
+      "hero": {
+        "visible": true,
+        "heading": "Spaces That Feel Like Home.",
+        "italic": [
+          3,
+          4
+        ],
+        "description": "Thoughtfully designed interiors. Precision-crafted details. Spaces made for living.",
+        "image": "project-13",
+        "video": "",
+        "primary": {
+          "label": "Explore Our Work",
+          "link": "/projects/"
+        },
+        "secondary": {
+          "label": "Start Your Project",
+          "link": "/contact/"
+        },
+        "align": "left"
+      },
+      "villa": {
+        "visible": true
+      },
+      "about": {
+        "visible": true,
+        "eyebrow": "Swastam Interiors LLP",
+        "heading": "Rooted in Care. Built on Trust.",
+        "italic": [
+          2
+        ],
+        "description": "Swastam Interiors LLP creates elegant, functional, and timeless residential and commercial interiors — delivering quality craftsmanship through innovative design and advanced manufacturing in Kochi.",
+        "supporting": "From modular kitchens to turnkey offices, we keep design, production, and installation aligned so every project feels considered, honest, and built to last.",
+        "highlights": null,
+        "badge": {
+          "value": "10+",
+          "label": "Years of experience"
+        },
+        "images": [
+          "project-05",
+          "project-09"
+        ],
+        "button": {
+          "label": "More about Swastam",
+          "link": "/about/"
+        }
+      },
+      "services": {
+        "visible": true,
+        "eyebrow": "What we craft",
+        "heading": "Design & manufacturing that elevates everyday living",
+        "italic": [
+          4,
+          5,
+          6
+        ],
+        "description": "From residential interiors and modular kitchens to commercial spaces and turnkey solutions — we design, manufacture, and install with care.",
+        "groups": null
+      },
+      "projects": {
+        "visible": true,
+        "eyebrow": "Signature work",
+        "heading": "Spaces Crafted with Care",
+        "italic": [
+          2,
+          3
+        ],
+        "description": "Living rooms, modular kitchens, bedrooms, dining areas and wardrobes — each designed around the people who use them, and built in our own facility.",
+        "selected": null,
+        "count": 5
+      },
+      "manufacturing": {
+        "visible": true,
+        "eyebrow": null,
+        "heading": "Precision Behind Every Finish.",
+        "italic": [
+          2,
+          3
+        ],
+        "description": "Pressing, CNC cutting, edge banding, and boring — precision stages that keep quality consistent from drawing to delivery.",
+        "supporting": "Because our furniture is built in our own facility, design, production and installation stay aligned — fewer handoffs, clearer timelines, finishes you can trust.",
+        "note": "Under one roof — one team, one standard.",
+        "button": {
+          "label": "Inside Our Manufacturing",
+          "link": "/manufacturing/"
+        }
+      },
+      "process": {
+        "visible": true,
+        "eyebrow": "How we work",
+        "heading": "A clear path from first conversation to lasting support.",
+        "description": "Six stages, one accountable team — so you always know what happens next.",
+        "steps": null
+      },
+      "why": {
+        "visible": true,
+        "eyebrow": "What sets us apart",
+        "heading": "Principles we bring into every home and workplace.",
+        "italic": [
+          3
+        ],
+        "image": "project-10",
+        "benefits": null
+      },
+      "testimonials": {
+        "visible": true,
+        "eyebrow": "Customer testimonials",
+        "heading": "Voices of our clients",
+        "selected": null
+      },
+      "gallery": {
+        "visible": true,
+        "eyebrow": "Gallery",
+        "heading": "Spaces crafted with precision and care",
+        "italic": [
+          3,
+          4,
+          5
+        ],
+        "description": "A look across our living rooms, kitchens, bedrooms, dining areas and wardrobes.",
+        "count": 9
+      },
+      "faq": {
+        "visible": true,
+        "eyebrow": "FAQ",
+        "heading": "Answers before you begin.",
+        "description": "Common questions about our interiors, manufacturing and process.",
+        "count": 6
+      },
+      "cta": {
+        "visible": true,
+        "eyebrow": "Start your project",
+        "heading": "Your Space. Your Vision. Our Craft.",
+        "italic": [
+          4,
+          5
+        ],
+        "description": "Let’s create a space that reflects the way you live and work.",
+        "image": "project-14",
+        "primary": {
+          "label": "Get a Free Quote",
+          "link": "/contact/"
+        },
+        "secondary": {
+          "label": "Talk to Our Team",
+          "link": "whatsapp"
+        }
+      },
+      "seo": {
+        "title": "Swastam Interiors | Interior Designers in Kochi, Kerala",
+        "description": "Swastam Interiors LLP — interior designers in Kochi with in-house manufacturing. Residential and commercial interiors, modular kitchens, wardrobes and turnkey design-to-installation projects."
+      }
+    },
+    "pages": {
+      "about": {
+        "hero": {
+          "eyebrow": "About us",
+          "heading": "Rooted in Care. Built on Trust.",
+          "italic": [
+            2
+          ],
+          "intro": "An interior design and manufacturing company in Kochi, creating spaces that are elegant, functional and built to last.",
+          "image": "project-03"
+        },
+        "seo": {
+          "title": "About Swastam Interiors | Interior Designers in Kochi",
+          "description": "Swastam Interiors LLP is a Kochi interior design and manufacturing company with over a decade of experience, creating residential and commercial interiors from its in-house facility at Edayar."
+        }
+      },
+      "services": {
+        "hero": {
+          "eyebrow": "Our services",
+          "heading": "Design, manufacture and install — under one roof.",
+          "italic": [
+            4,
+            5,
+            6
+          ],
+          "intro": "From modular kitchens to turnkey offices — design, manufacture, and install under one roof."
+        },
+        "seo": {
+          "title": "Interior Design Services in Kochi | Swastam Interiors",
+          "description": "Residential interiors, modular kitchens, wardrobes, living and bedroom interiors, offices, showrooms and turnkey solutions — designed, manufactured and installed by Swastam Interiors in Kochi."
+        }
+      },
+      "projects": {
+        "hero": {
+          "eyebrow": "Our projects",
+          "heading": "Crafting Beautiful Spaces with Precision and Care.",
+          "italic": [
+            4,
+            5,
+            6
+          ]
+        },
+        "seo": {
+          "title": "Interior Design Projects in Kochi | Swastam Interiors",
+          "description": "Living rooms, modular kitchens, bedrooms, dining spaces, wardrobes and office interiors by Swastam Interiors across Kochi — designed and manufactured in-house."
+        }
+      },
+      "manufacturing": {
+        "hero": {
+          "heading": "Precision Behind Every Finish.",
+          "intro": "Advanced in-house manufacturing — pressing, CNC cutting, edge banding, and boring under one roof, so quality stays consistent from drawing to delivery."
+        },
+        "seo": {
+          "title": "In-House Interior Manufacturing in Kochi | Swastam Interiors",
+          "description": "Swastam Interiors manufactures kitchens, wardrobes and furniture in-house at Edayar Industrial Area, Kochi — pressing, CNC cutting, edge banding and boring under one roof."
+        }
+      },
+      "gallery": {
+        "hero": {
+          "eyebrow": "Gallery",
+          "heading": "Spaces crafted with precision and care",
+          "italic": [
+            3,
+            4,
+            5
+          ]
+        },
+        "seo": {
+          "title": "Interior Design Gallery Kochi | Swastam Interiors",
+          "description": "A gallery of living rooms, modular kitchens, bedrooms, dining areas, wardrobes and vanity spaces designed by Swastam Interiors in Kochi."
+        }
+      },
+      "blogs": {
+        "hero": {
+          "eyebrow": "Journal",
+          "heading": "Ideas rooted in care, built on trust.",
+          "italic": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        "seo": {
+          "title": "Interior Design Blog Kochi | Swastam Interiors Journal",
+          "description": "Ideas on home interiors, modular kitchens, wardrobes, materials for Kerala homes and in-house manufacturing from the Swastam Interiors team in Kochi."
+        }
+      },
+      "faq": {
+        "hero": {
+          "eyebrow": "FAQ",
+          "heading": "Answers to common questions.",
+          "italic": [
+            2,
+            3
+          ],
+          "intro": "About our interiors, manufacturing and process."
+        },
+        "seo": {
+          "title": "FAQ | Swastam Interiors Kochi — Interior Design Questions",
+          "description": "Answers about Swastam Interiors' services, in-house manufacturing, location, turnkey projects, timelines, budgets, materials and after-installation support."
+        }
+      },
+      "contact": {
+        "hero": {
+          "eyebrow": "Contact",
+          "heading": "Let’s discuss your project.",
+          "italic": [
+            2,
+            3
+          ],
+          "intro": "Get in touch with Swastam Interiors LLP for inquiries about residential or commercial interiors, manufacturing, or turnkey solutions."
+        },
+        "seo": {
+          "title": "Contact Swastam Interiors Kochi | Free Design Quote",
+          "description": "Contact Swastam Interiors LLP, Edayar Industrial Area, Kochi – 683110. Call +91 98954 43222, WhatsApp or send an enquiry for residential, commercial or turnkey interiors."
+        }
+      },
+      "careers": {
+        "hero": {
+          "eyebrow": "Careers",
+          "heading": "Craft beautiful spaces with us.",
+          "italic": [
+            3,
+            4
+          ],
+          "intro": "Join Swastam Interiors LLP — craft beautiful spaces with a team rooted in care and built on trust. Explore open roles in design, manufacturing, and operations."
+        },
+        "seo": {
+          "title": "Careers at Swastam Interiors Kochi | Join Our Team",
+          "description": "Join Swastam Interiors LLP in Kochi. Open roles in design, manufacturing and operations: Interior Designer, CNC Operator, Accountant, Site Supervisor and Marketing Manager."
+        }
+      },
+      "testimonials": {
+        "hero": {
+          "eyebrow": "Customer testimonials",
+          "heading": "Voices of Our Clients",
+          "italic": [
+            2,
+            3
+          ],
+          "intro": "Real homes, real spaces, real stories from our clients."
+        },
+        "seo": {
+          "title": "Client Testimonials | Swastam Interiors Kochi",
+          "description": "What homeowners and businesses say about working with Swastam Interiors — design, in-house manufacturing and turnkey delivery in Kochi."
+        }
+      },
+      "privacy": {
+        "hero": {
+          "heading": "Privacy Policy"
+        },
+        "seo": {
+          "title": "Privacy Policy | Swastam Interiors LLP",
+          "description": "How Swastam Interiors LLP collects, uses and protects information you share through our website and enquiries."
+        }
+      },
+      "terms": {
+        "hero": {
+          "heading": "Terms & Conditions"
+        },
+        "seo": {
+          "title": "Terms & Conditions | Swastam Interiors LLP",
+          "description": "Terms and conditions for using the Swastam Interiors LLP website and services."
+        }
+      }
+    },
+    "customPages": [],
+    "highlights": [
+      "Over a decade of industry experience",
+      "Customer-first approach",
+      "Innovative designs",
+      "Quality craftsmanship",
+      "Advanced in-house manufacturing"
+    ],
+    "values": [
+      {
+        "n": "01",
+        "title": "Quality Craftsmanship",
+        "text": "Details, joins, and finishes built to last daily use."
+      },
+      {
+        "n": "02",
+        "title": "Trust & Transparency",
+        "text": "Clear communication from estimate through handover."
+      },
+      {
+        "n": "03",
+        "title": "Customer-Centric",
+        "text": "Designs shaped around how you actually live and work."
+      },
+      {
+        "n": "04",
+        "title": "On-Time Delivery",
+        "text": "Coordinated manufacturing and install schedules you can plan around."
+      },
+      {
+        "n": "05",
+        "title": "Long-Term Relationships",
+        "text": "Support after installation — not just a one-time handoff."
+      },
+      {
+        "n": "06",
+        "title": "In-House Manufacturing",
+        "text": "Pressing, CNC, edge banding, and boring under one roof."
+      }
+    ],
+    "manufacturingStages": [
+      {
+        "n": "01",
+        "id": "pressing",
+        "title": "Pressing",
+        "short": "Stable laminates and surfaces bonded for lasting flatness and finish.",
+        "detail": "Decorative laminates and surfaces are bonded to the core board under even pressure. A well-pressed panel stays flat, resists lifting at the surface and gives every shutter the same consistent finish.",
+        "photo": null
+      },
+      {
+        "n": "02",
+        "id": "cnc",
+        "title": "CNC Cutting",
+        "short": "Accurate panel profiles cut to plan for clean joins and fit.",
+        "detail": "Panels are cut by computer-controlled machinery directly from the approved drawings. Repeatable, accurate cuts mean joints close cleanly and units fit the measured space as designed.",
+        "photo": null
+      },
+      {
+        "n": "03",
+        "id": "edge",
+        "title": "Edge Banding",
+        "short": "Sealed edges that look refined and stand up to everyday wear.",
+        "detail": "Every exposed edge is sealed with a matching band. Sealing protects the board core from moisture — important in Kerala's humidity — and gives cabinets a crisp, finished line.",
+        "photo": null
+      },
+      {
+        "n": "04",
+        "id": "boring",
+        "title": "Boring",
+        "short": "Precise hardware holes so hinges, slides, and fittings align perfectly.",
+        "detail": "Holes for hinges, drawer slides, shelf supports and connectors are drilled to position. Precise boring is what lets doors hang evenly and drawers glide when the unit is assembled on site.",
+        "photo": null
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "Swastam transformed our apartment into a warm, functional home. The team listened carefully and delivered quality we can feel every day. From the first consultation to the final handover, every detail was handled with care.",
+        "name": "Ananya Menon",
+        "role": "Homeowner, Kochi"
+      },
+      {
+        "quote": "Our office interiors were completed on time with excellent finish. Professional, transparent, and truly rooted in care. The workspace now feels premium and productive for our entire team.",
+        "name": "Rahul Krishnan",
+        "role": "Business Owner"
+      },
+      {
+        "quote": "From modular kitchen to wardrobes, every detail was thoughtfully crafted. We recommend Swastam without hesitation. Their in-house manufacturing gave us confidence in both quality and timelines.",
+        "name": "Priya Nair",
+        "role": "Villa Project"
+      },
+      {
+        "quote": "Turnkey delivery made the process stress-free. Design, manufacturing, and installation were seamless end to end. Clients walking into our showroom always notice the finishes first.",
+        "name": "Vivek Thomas",
+        "role": "Showroom Client"
+      },
+      {
+        "quote": "Beautiful spaces, honest communication, and lasting quality. Swastam lived up to their promise — built on trust. Our living areas feel elegant yet practical for everyday family life.",
+        "name": "Meera Joseph",
+        "role": "Residential Client"
+      },
+      {
+        "quote": "In-house manufacturing made a clear difference in precision and timelines. Outstanding craftsmanship throughout. We appreciated the clear updates and the care taken with every material choice.",
+        "name": "Arjun R.",
+        "role": "Commercial Fit-out"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What services does Swastam Interiors offer?",
+        "a": "We provide residential and commercial interiors, modular kitchens, custom wardrobes, living and bedroom interiors, office fit-outs, and complete turnkey design–manufacture–install solutions.",
+        "showOnHomepage": true
+      },
+      {
+        "q": "Do you manufacture in-house?",
+        "a": "Yes. Our advanced in-house facility in Kochi handles pressing, CNC cutting, edge banding, and boring so every piece meets consistent quality standards.",
+        "showOnHomepage": true
+      },
+      {
+        "q": "Where are you located?",
+        "a": "Edayar Industrial Area, Kochi – 683110. We serve homes and businesses across Kochi and surrounding regions.",
+        "showOnHomepage": true
+      },
+      {
+        "q": "Do you offer turnkey interior solutions?",
+        "a": "Yes. From concept design and material selection to manufacturing and on-site installation, we manage the full journey under one roof.",
+        "showOnHomepage": true
+      },
+      {
+        "q": "How long does a typical residential project take?",
+        "a": "Timelines vary by scope. A modular kitchen or wardrobe set often takes a few weeks after design approval, while full-home interiors may take longer. We share a clear schedule before work begins.",
+        "showOnHomepage": true
+      },
+      {
+        "q": "Can you work within my budget?",
+        "a": "Absolutely. We discuss priorities early, suggest practical material options, and design solutions that balance aesthetics, durability, and your investment.",
+        "showOnHomepage": true
+      },
+      {
+        "q": "Do you handle commercial and office interiors?",
+        "a": "Yes. We design and deliver offices, showrooms, retail spaces, and workstations with the same precision manufacturing used for homes.",
+        "showOnHomepage": true
+      },
+      {
+        "q": "What materials and finishes do you use?",
+        "a": "We work with quality laminates, veneers, hardware, and finishes suited to Kerala’s climate — chosen for longevity, ease of maintenance, and visual appeal.",
+        "showOnHomepage": true
+      },
+      {
+        "q": "How do I start a project with Swastam?",
+        "a": "Contact us via the website form, phone, or WhatsApp. We’ll schedule a consultation, understand your space and needs, and share a design direction with next steps.",
+        "showOnHomepage": true
+      },
+      {
+        "q": "Do you provide after-installation support?",
+        "a": "Yes. We stand by our workmanship and are available for post-installation guidance and support so your interiors continue to perform as intended.",
+        "showOnHomepage": true
+      }
+    ],
+    "careers": [
+      {
+        "title": "Interior Designer",
+        "location": "Kochi",
+        "team": "Design"
+      },
+      {
+        "title": "CNC Operator",
+        "location": "Kochi",
+        "team": "Manufacturing"
+      },
+      {
+        "title": "Accountant",
+        "location": "Kochi",
+        "team": "Operations"
+      },
+      {
+        "title": "Site Supervisor",
+        "location": "Kochi",
+        "team": "Installation"
+      },
+      {
+        "title": "Marketing Manager",
+        "location": "Kochi",
+        "team": "Operations"
+      }
+    ],
+    "serviceGroups": [
+      {
+        "id": "residential",
+        "eyebrow": "Homes",
+        "title": "Residential Interiors",
+        "intro": "Spaces for living, cooking, resting, and gathering — tailored to your home.",
+        "image": "project-03",
+        "items": [
+          "Living room interiors",
+          "Bedroom interiors",
+          "Modular kitchens",
+          "Wardrobes",
+          "Dining spaces",
+          "TV units"
+        ],
+        "link": "/services/residential-interiors/"
+      },
+      {
+        "id": "commercial",
+        "eyebrow": "Workplaces",
+        "title": "Commercial Interiors",
+        "intro": "Professional environments built for durability, clarity, and brand presence.",
+        "image": "project-06",
+        "items": [
+          "Office interiors",
+          "Showrooms",
+          "Retail spaces",
+          "Workstations"
+        ],
+        "link": "/services/commercial-interiors/"
+      },
+      {
+        "id": "turnkey",
+        "eyebrow": "End to end",
+        "title": "Turnkey Solutions",
+        "intro": "One team. One standard. From first sketch to final install.",
+        "image": "project-13",
+        "items": [
+          "Interior design",
+          "Manufacturing",
+          "Installation",
+          "Project coordination"
+        ],
+        "link": "/services/turnkey-interior-solutions/"
+      }
+    ],
+    "services": [
+      {
+        "slug": "residential-interiors",
+        "title": "Residential Interiors",
+        "group": "Homes",
+        "image": "project-03",
+        "gallery": [
+          "project-13",
+          "project-05",
+          "project-15"
+        ],
+        "summary": "Spaces for living, cooking, resting, and gathering — tailored to your home.",
+        "seoTitle": "Home Interior Designers in Kochi | Residential Interiors | Swastam",
+        "seoDescription": "Complete home interiors in Kochi — living rooms, bedrooms, modular kitchens, wardrobes and dining spaces, designed and manufactured in-house by Swastam Interiors.",
+        "body": [
+          "A home works best when every room is planned around the people who live in it. We begin with how your family uses each space — morning routines, gatherings, quiet corners — and shape layouts, storage and finishes around those moments.",
+          "Because our furniture and joinery are manufactured in our own facility in Kochi, the design you approve is the design that is built. Kitchens, wardrobes, TV units and panelling are produced to the same drawings our designers prepare, then fitted on site by our team."
+        ],
+        "includes": [
+          "Space planning and furniture layouts",
+          "Material, colour and finish direction",
+          "Modular kitchens, wardrobes and TV units",
+          "Wall panelling, storage and display units",
+          "In-house manufacturing and on-site installation"
+        ]
+      },
+      {
+        "slug": "modular-kitchens",
+        "title": "Modular Kitchens",
+        "group": "Homes",
+        "image": "project-10",
+        "gallery": [
+          "project-09",
+          "project-06",
+          "project-04"
+        ],
+        "summary": "Practical storage, clean lines, and durable materials for Kochi homes.",
+        "seoTitle": "Modular Kitchen in Kochi | Designed & Manufactured In-House | Swastam",
+        "seoDescription": "Modular kitchens in Kochi planned around prep, cook and clean — base, wall and tall units manufactured in Swastam's in-house facility and installed by our team.",
+        "body": [
+          "A kitchen works hardest in the home. We design modular layouts around workflow — prep, cook, clean — with storage that keeps counters clear and materials that stand up to daily use in Kerala's climate.",
+          "Carcasses and shutters are cut, edge-banded and bored in our Kochi facility, so hinges, drawer slides and fittings align precisely when the kitchen is assembled on site."
+        ],
+        "includes": [
+          "Layout planning — parallel, L-shaped, U-shaped and island kitchens",
+          "Base, wall and tall storage units",
+          "Drawer and internal organisation planning",
+          "Laminate, veneer and lacquer-look finish options",
+          "Hardware selection and on-site installation"
+        ]
+      },
+      {
+        "slug": "wardrobes",
+        "title": "Wardrobes",
+        "group": "Homes",
+        "image": "project-07",
+        "gallery": [
+          "project-14",
+          "project-11",
+          "project-05"
+        ],
+        "summary": "Custom storage that looks seamless and works harder for your clothes and essentials.",
+        "seoTitle": "Wardrobe Designers in Kochi | Custom Wardrobes | Swastam Interiors",
+        "seoDescription": "Custom wardrobes in Kochi — sliding, hinged and walk-in storage with tailored internal layouts, manufactured in-house by Swastam Interiors.",
+        "body": [
+          "From slim sliding wardrobes to walk-in storage, we tailor internal layouts — hanging, shelves, drawers — so every inch earns its place without crowding the room.",
+          "Each wardrobe is built to the measured dimensions of your room in our facility, with sealed edges and precisely bored hardware so doors and drawers keep running smoothly."
+        ],
+        "includes": [
+          "Hinged, sliding and walk-in wardrobes",
+          "Internal layouts for hanging, folding and drawers",
+          "Loft and overhead storage",
+          "Dressing units and mirrors",
+          "Finish selection and installation"
+        ]
+      },
+      {
+        "slug": "living-room-interiors",
+        "title": "Living Room Interiors",
+        "group": "Homes",
+        "image": "project-13",
+        "gallery": [
+          "project-03",
+          "project-01",
+          "project-15"
+        ],
+        "summary": "Elegant seating zones, TV units, and finishes that welcome guests and daily life.",
+        "seoTitle": "Living Room Interior Design in Kochi | TV Units & Panelling | Swastam",
+        "seoDescription": "Living room interiors in Kochi — TV feature walls, display units, panelling and storage designed for comfort and everyday living by Swastam Interiors.",
+        "body": [
+          "Living rooms should photograph well and live well. We combine soft seating flow, media units, and durable finishes so the space feels inviting for both quiet evenings and celebrations.",
+          "Feature walls, TV units, partitions and display shelving are designed together, so lighting, storage and wiring are resolved before anything is built."
+        ],
+        "includes": [
+          "Seating layouts and circulation planning",
+          "TV units and feature walls",
+          "Display shelving and partitions",
+          "Wall panelling and accent lighting coordination",
+          "Manufacturing and installation"
+        ]
+      },
+      {
+        "slug": "bedroom-interiors",
+        "title": "Bedroom Interiors",
+        "group": "Homes",
+        "image": "project-14",
+        "gallery": [
+          "project-05",
+          "project-11",
+          "project-08"
+        ],
+        "summary": "Calm palettes, smart storage, and lighting that support better sleep.",
+        "seoTitle": "Bedroom Interior Design in Kochi | Swastam Interiors",
+        "seoDescription": "Bedroom interiors in Kochi with integrated wardrobes, headboard walls, study units and calm palettes — designed and manufactured by Swastam Interiors.",
+        "body": [
+          "Bedrooms deserve quiet clarity. Soft tones, clutter-free surfaces, and wardrobe integration help the room feel restful — with lighting layers for wind-down and morning routines.",
+          "Headboard walls, side tables, study desks, window seats and wardrobes are planned as one composition so the room feels calm rather than furnished piece by piece."
+        ],
+        "includes": [
+          "Headboard and feature walls",
+          "Integrated wardrobes and lofts",
+          "Study desks and window seats",
+          "Dressing units",
+          "Manufacturing and installation"
+        ]
+      },
+      {
+        "slug": "dining-spaces",
+        "title": "Dining Spaces",
+        "group": "Homes",
+        "image": "project-15",
+        "gallery": [
+          "project-01",
+          "project-13"
+        ],
+        "summary": "Dining areas designed for everyday meals and family gatherings.",
+        "seoTitle": "Dining Room Interiors in Kochi | Crockery Units | Swastam Interiors",
+        "seoDescription": "Dining spaces in Kochi — crockery units, display storage, prayer units and feature walls designed and manufactured by Swastam Interiors.",
+        "body": [
+          "The dining area is often where a home's rooms meet. We design it to connect naturally with the living room and kitchen while giving it its own sense of occasion.",
+          "Crockery units, display shelving, prayer units and sideboards are manufactured in-house and finished to match the surrounding rooms."
+        ],
+        "includes": [
+          "Crockery and display units",
+          "Sideboards and storage",
+          "Prayer units",
+          "Feature walls and partitions",
+          "Installation"
+        ]
+      },
+      {
+        "slug": "commercial-interiors",
+        "title": "Commercial Interiors",
+        "group": "Workplaces",
+        "image": "project-06",
+        "gallery": [
+          "project-01"
+        ],
+        "summary": "Professional environments built for durability, clarity, and brand presence.",
+        "seoTitle": "Commercial Interior Designers in Kochi | Swastam Interiors",
+        "seoDescription": "Commercial interiors in Kochi — offices, showrooms, retail spaces and workstations designed, manufactured and installed by Swastam Interiors.",
+        "body": [
+          "Commercial spaces need durability and clarity. We design offices, showrooms and retail interiors with efficient layouts, hard-wearing surfaces and a polished look that reflects your brand.",
+          "The same in-house manufacturing used for our residential work produces counters, display systems, storage and workstations to plan, helping keep commercial schedules coordinated."
+        ],
+        "includes": [
+          "Office interiors",
+          "Showrooms",
+          "Retail spaces",
+          "Workstations",
+          "Reception and display joinery"
+        ]
+      },
+      {
+        "slug": "office-interiors",
+        "title": "Office Interiors",
+        "group": "Workplaces",
+        "image": "project-08",
+        "gallery": [
+          "project-06"
+        ],
+        "summary": "Workstations, meeting zones, and finishes that look professional and function daily.",
+        "seoTitle": "Office Interiors in Kochi | Workstations & Fit-outs | Swastam",
+        "seoDescription": "Office interiors in Kochi — workstations, cabins, meeting zones and storage designed and manufactured in-house by Swastam Interiors.",
+        "body": [
+          "Commercial spaces need durability and clarity. We design offices and workstations with efficient layouts, durable surfaces, and a polished look that supports focus and client meetings.",
+          "Workstations, storage and cabin furniture are manufactured to plan in our facility and installed in coordination with your move-in schedule."
+        ],
+        "includes": [
+          "Space planning",
+          "Workstations and cabins",
+          "Meeting and reception areas",
+          "Storage and filing",
+          "Installation"
+        ]
+      },
+      {
+        "slug": "showrooms-and-retail",
+        "title": "Showrooms & Retail",
+        "group": "Workplaces",
+        "image": "project-01",
+        "gallery": [
+          "project-06"
+        ],
+        "summary": "Display-led interiors where the finish is the first thing customers notice.",
+        "seoTitle": "Showroom & Retail Interior Design in Kochi | Swastam Interiors",
+        "seoDescription": "Showroom and retail interiors in Kochi — display systems, counters and storage designed, manufactured and installed by Swastam Interiors.",
+        "body": [
+          "In a showroom or shop, the interior is part of the product. We plan circulation, sightlines and display so customers move naturally through the space.",
+          "Display shelving, counters and back-of-house storage are built in-house with sealed edges and durable finishes suited to heavy daily use."
+        ],
+        "includes": [
+          "Layout and circulation planning",
+          "Display shelving and lit niches",
+          "Counters and cash desks",
+          "Storage",
+          "Installation"
+        ]
+      },
+      {
+        "slug": "turnkey-interior-solutions",
+        "title": "Turnkey Interior Solutions",
+        "group": "End to end",
+        "image": "project-13",
+        "gallery": [
+          "project-10",
+          "project-14",
+          "project-03"
+        ],
+        "summary": "One team for design, manufacturing, and installation — less stress, clearer accountability.",
+        "seoTitle": "Turnkey Interior Solutions in Kerala | Design to Installation | Swastam",
+        "seoDescription": "Turnkey interiors in Kochi and Kerala — design, in-house manufacturing, installation and project coordination under one roof with Swastam Interiors.",
+        "body": [
+          "Turnkey means fewer handoffs. When Swastam owns design through installation, you get aligned decisions, coordinated schedules, and a single point of accountability from first sketch to final handover.",
+          "Our designers, production team and installers work from the same drawings, so changes are resolved once and carried through every stage."
+        ],
+        "includes": [
+          "Interior design and drawings",
+          "Planning and estimation",
+          "In-house manufacturing",
+          "Delivery and installation",
+          "Project coordination and after-sales support"
+        ]
+      }
+    ],
+    "turnkeySteps": [
+      {
+        "n": "01",
+        "title": "Design",
+        "text": "Concept layouts, material direction, and detailed drawings shaped around how you live or work."
+      },
+      {
+        "n": "02",
+        "title": "Manufacturing",
+        "text": "Precision build in our Kochi facility — pressing, CNC, edge banding, and boring under one roof."
+      },
+      {
+        "n": "03",
+        "title": "Installation",
+        "text": "On-site fitting with careful finishing so every unit sits true, clean, and ready for daily use."
+      }
+    ],
+    "processSteps": [
+      {
+        "n": "01",
+        "title": "Consultation",
+        "text": "We listen to your space, needs, and budget."
+      },
+      {
+        "n": "02",
+        "title": "Concept & Design",
+        "text": "Layouts and finishes that feel personal and practical."
+      },
+      {
+        "n": "03",
+        "title": "Planning & Estimation",
+        "text": "Clear scope, materials, and transparent costing."
+      },
+      {
+        "n": "04",
+        "title": "Manufacturing",
+        "text": "Built in-house with quality checks at every stage."
+      },
+      {
+        "n": "05",
+        "title": "Delivery & Installation",
+        "text": "Coordinated on-site fit-out and finishing."
+      },
+      {
+        "n": "06",
+        "title": "After-Sales Support",
+        "text": "We're here after handover when you need us."
+      }
+    ],
+    "collections": [
+      {
+        "slug": "living-room-interiors",
+        "title": "Living Room Interiors",
+        "short": "Living Rooms",
+        "cover": "project-03",
+        "intro": "Feature walls, TV units and display joinery for living rooms that welcome guests and everyday life."
+      },
+      {
+        "slug": "modular-kitchens",
+        "title": "Modular Kitchens",
+        "short": "Modular Kitchens",
+        "cover": "project-09",
+        "intro": "Kitchens planned around prep, cook and clean — manufactured in our Kochi facility."
+      },
+      {
+        "slug": "bedrooms-dining-areas",
+        "title": "Bedrooms & Dining Areas",
+        "short": "Bedrooms & Dining",
+        "cover": "project-11",
+        "intro": "Restful bedrooms and connected dining spaces designed as one home."
+      },
+      {
+        "slug": "wardrobes-office-interiors",
+        "title": "Wardrobes & Office Interiors",
+        "short": "Wardrobes & Offices",
+        "cover": "project-07",
+        "intro": "Made-to-measure storage for homes and practical, polished workspaces."
+      },
+      {
+        "slug": "bedroom-interiors",
+        "title": "Bedroom Interiors",
+        "short": "Bedrooms",
+        "cover": "project-05",
+        "intro": "Integrated wardrobes, window seats and calm palettes for better rest."
+      },
+      {
+        "slug": "dining-spaces",
+        "title": "Dining Spaces",
+        "short": "Dining Areas",
+        "cover": "project-15",
+        "intro": "Dining areas that connect kitchen and living room with a sense of occasion."
+      }
+    ],
+    "projects": [
+      {
+        "published": true,
+        "slug": "panampilly-family-living",
+        "collection": "living-room-interiors",
+        "title": "Panampilly Family Living",
+        "location": "Panampilly Nagar, Kochi",
+        "client": "Ananya Menon",
+        "area": "480 sq.ft",
+        "duration": "6 weeks",
+        "year": "2024",
+        "images": [
+          "project-03",
+          "project-04",
+          "project-12"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "marine-drive-apartment-lounge",
+        "collection": "living-room-interiors",
+        "title": "Marine Drive Apartment Lounge",
+        "location": "Marine Drive, Kochi",
+        "client": "Rahul Krishnan",
+        "area": "320 sq.ft",
+        "duration": "4 weeks",
+        "year": "2025",
+        "images": [
+          "project-04",
+          "project-01"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "vyttila-villa-hall",
+        "collection": "living-room-interiors",
+        "title": "Vyttila Villa Hall",
+        "location": "Vyttila, Kochi",
+        "client": "Priya Nair",
+        "area": "720 sq.ft",
+        "duration": "8 weeks",
+        "year": "2023",
+        "images": [
+          "project-12",
+          "project-03",
+          "project-14"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "kakkanad-parallel-kitchen",
+        "collection": "modular-kitchens",
+        "title": "Kakkanad Parallel Kitchen",
+        "location": "Kakkanad, Kochi",
+        "client": "Meera Joseph",
+        "area": "110 sq.ft",
+        "duration": "5 weeks",
+        "year": "2024",
+        "images": [
+          "project-09",
+          "project-08",
+          "project-07"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "edappally-l-shaped-kitchen",
+        "collection": "modular-kitchens",
+        "title": "Edappally L-Shaped Kitchen",
+        "location": "Edappally, Kochi",
+        "client": "Vivek Thomas",
+        "area": "145 sq.ft",
+        "duration": "6 weeks",
+        "year": "2025",
+        "images": [
+          "project-08",
+          "project-09",
+          "project-06"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "fort-kochi-suite-dining",
+        "collection": "bedrooms-dining-areas",
+        "title": "Fort Kochi Suite & Dining",
+        "location": "Fort Kochi",
+        "client": "Arjun R.",
+        "area": "540 sq.ft",
+        "duration": "7 weeks",
+        "year": "2024",
+        "images": [
+          "project-11",
+          "project-05",
+          "project-15"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "aluva-twin-bedroom-set",
+        "collection": "bedrooms-dining-areas",
+        "title": "Aluva Twin Bedroom Set",
+        "location": "Aluva, Kochi",
+        "client": "Nikhil S.",
+        "area": "380 sq.ft",
+        "duration": "5 weeks",
+        "year": "2023",
+        "images": [
+          "project-05",
+          "project-14",
+          "project-11"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "palarivattom-walk-in-wardrobe",
+        "collection": "wardrobes-office-interiors",
+        "title": "Palarivattom Walk-in Wardrobe",
+        "location": "Palarivattom, Kochi",
+        "client": "Megna Philip",
+        "area": "90 sq.ft",
+        "duration": "3 weeks",
+        "year": "2025",
+        "images": [
+          "project-07",
+          "project-06",
+          "project-12"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "infopark-workstation-floor",
+        "collection": "wardrobes-office-interiors",
+        "title": "Infopark Workstation Floor",
+        "location": "Infopark, Kochi",
+        "client": "Nova Tech Pvt Ltd",
+        "area": "1,800 sq.ft",
+        "duration": "10 weeks",
+        "year": "2024",
+        "images": [
+          "project-13",
+          "project-11",
+          "project-12"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "thrikkakara-master-bedroom",
+        "collection": "bedroom-interiors",
+        "title": "Thrikkakara Master Bedroom",
+        "location": "Thrikkakara, Kochi",
+        "client": "Sneha & Ajay",
+        "area": "260 sq.ft",
+        "duration": "5 weeks",
+        "year": "2024",
+        "images": [
+          "project-05",
+          "project-14",
+          "project-04"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "kadavanthra-kids-bedroom",
+        "collection": "bedroom-interiors",
+        "title": "Kadavanthra Kids Bedroom",
+        "location": "Kadavanthra, Kochi",
+        "client": "The George Family",
+        "area": "180 sq.ft",
+        "duration": "4 weeks",
+        "year": "2025",
+        "images": [
+          "project-14",
+          "project-05",
+          "project-01"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "kaloor-formal-dining",
+        "collection": "dining-spaces",
+        "title": "Kaloor Formal Dining",
+        "location": "Kaloor, Kochi",
+        "client": "Joseph Family",
+        "area": "210 sq.ft",
+        "duration": "4 weeks",
+        "year": "2024",
+        "images": [
+          "project-15",
+          "project-01",
+          "project-03"
+        ]
+      },
+      {
+        "published": true,
+        "slug": "ernakulam-compact-dining-nook",
+        "collection": "dining-spaces",
+        "title": "Ernakulam Compact Dining Nook",
+        "location": "Ernakulam, Kochi",
+        "client": "Lakshmi R.",
+        "area": "95 sq.ft",
+        "duration": "3 weeks",
+        "year": "2023",
+        "images": [
+          "project-01",
+          "project-15",
+          "project-12"
+        ]
+      }
+    ],
+    "featured": [
+      {
+        "collection": "living-room-interiors",
+        "image": "project-13",
+        "label": "Living"
+      },
+      {
+        "collection": "modular-kitchens",
+        "image": "project-10",
+        "label": "Kitchen"
+      },
+      {
+        "collection": "bedroom-interiors",
+        "image": "project-14",
+        "label": "Bedroom"
+      },
+      {
+        "collection": "dining-spaces",
+        "image": "project-15",
+        "label": "Dining"
+      },
+      {
+        "collection": "wardrobes-office-interiors",
+        "image": "project-07",
+        "label": "Wardrobe"
+      }
+    ],
+    "blogCategories": [
+      "All",
+      "Homes",
+      "Kitchens & Storage",
+      "Craft",
+      "Guides"
+    ],
+    "blogs": [
+      {
+        "slug": "designing-spaces-that-feel-like-home",
+        "title": "Designing Spaces That Feel Like Home",
+        "category": "Homes",
+        "image": "project-03",
+        "excerpt": "Thoughtful layouts and warm materials that bring comfort into everyday living.",
+        "body": [
+          "A home should feel calm the moment you walk in. At Swastam Interiors, we begin with how you live — morning routines, family gatherings, quiet corners — and shape layouts that support those moments.",
+          "Warm materials, balanced lighting, and practical storage turn beautiful rooms into spaces you actually use every day."
+        ],
+        "related": [
+          "/services/residential-interiors/",
+          "/projects/living-room-interiors/"
+        ],
+        "featured": true
+      },
+      {
+        "slug": "why-in-house-manufacturing-matters",
+        "title": "Why In-House Manufacturing Matters",
+        "category": "Craft",
+        "image": "project-10",
+        "excerpt": "Precision, timelines, and finish quality improve when craft stays under one roof.",
+        "body": [
+          "When design and manufacturing happen together, fewer details get lost in translation. Our Kochi facility uses CNC, edge banding, and careful quality checks so every cabinet and panel matches the approved plan.",
+          "That control means clearer timelines and finishes you can trust."
+        ],
+        "related": [
+          "/manufacturing/"
+        ]
+      },
+      {
+        "slug": "modular-kitchens-built-for-real-life",
+        "title": "Modular Kitchens Built for Real Life",
+        "category": "Kitchens & Storage",
+        "image": "project-09",
+        "excerpt": "Practical storage, clean lines, and durable materials for Kochi homes.",
+        "body": [
+          "A kitchen works hardest in the home. We design modular layouts around workflow — prep, cook, clean — with storage that keeps counters clear and materials that stand up to daily use in Kerala’s climate."
+        ],
+        "related": [
+          "/services/modular-kitchens/",
+          "/projects/modular-kitchens/"
+        ]
+      },
+      {
+        "slug": "wardrobe-solutions-for-small-and-large-homes",
+        "title": "Wardrobe Solutions for Small and Large Homes",
+        "category": "Kitchens & Storage",
+        "image": "project-07",
+        "excerpt": "Custom storage that looks seamless and works harder for your clothes and essentials.",
+        "body": [
+          "From slim sliding wardrobes to walk-in storage, we tailor internal layouts — hanging, shelves, drawers — so every inch earns its place without crowding the room."
+        ],
+        "related": [
+          "/services/wardrobes/"
+        ]
+      },
+      {
+        "slug": "living-rooms-that-balance-comfort-and-style",
+        "title": "Living Rooms That Balance Comfort and Style",
+        "category": "Homes",
+        "image": "project-13",
+        "excerpt": "Elegant seating zones, TV units, and finishes that welcome guests and daily life.",
+        "body": [
+          "Living rooms should photograph well and live well. We combine soft seating flow, media units, and durable finishes so the space feels inviting for both quiet evenings and celebrations."
+        ],
+        "related": [
+          "/services/living-room-interiors/",
+          "/projects/living-room-interiors/"
+        ]
+      },
+      {
+        "slug": "bedroom-interiors-for-restful-nights",
+        "title": "Bedroom Interiors for Restful Nights",
+        "category": "Homes",
+        "image": "project-05",
+        "excerpt": "Calm palettes, smart storage, and lighting that support better sleep.",
+        "body": [
+          "Bedrooms deserve quiet clarity. Soft tones, clutter-free surfaces, and wardrobe integration help the room feel restful — with lighting layers for wind-down and morning routines."
+        ],
+        "related": [
+          "/services/bedroom-interiors/",
+          "/projects/bedroom-interiors/"
+        ]
+      },
+      {
+        "slug": "office-interiors-that-boost-productivity",
+        "title": "Office Interiors That Boost Productivity",
+        "category": "Guides",
+        "image": "project-08",
+        "excerpt": "Workstations, meeting zones, and finishes that look professional and function daily.",
+        "body": [
+          "Commercial spaces need durability and clarity. We design offices and workstations with efficient layouts, durable surfaces, and a polished look that supports focus and client meetings."
+        ],
+        "related": [
+          "/services/office-interiors/"
+        ]
+      },
+      {
+        "slug": "choosing-materials-for-kerala-homes",
+        "title": "Choosing Materials for Kerala Homes",
+        "category": "Craft",
+        "image": "project-12",
+        "excerpt": "Finishes and hardware that handle humidity while staying beautiful for years.",
+        "body": [
+          "Humidity and coastal air matter. We recommend laminates, seals, and hardware suited to local conditions so kitchens and wardrobes stay stable, easy to clean, and long-lasting."
+        ],
+        "related": [
+          "/manufacturing/"
+        ]
+      },
+      {
+        "slug": "the-turnkey-advantage-explained",
+        "title": "The Turnkey Advantage, Explained",
+        "category": "Guides",
+        "image": "project-01",
+        "excerpt": "One team for design, manufacturing, and installation — less stress, clearer accountability.",
+        "body": [
+          "Turnkey means fewer handoffs. When Swastam owns design through installation, you get aligned decisions, coordinated schedules, and a single point of accountability from first sketch to final handover."
+        ],
+        "related": [
+          "/services/turnkey-interior-solutions/"
+        ]
+      },
+      {
+        "slug": "how-to-prepare-for-your-interior-consultation",
+        "title": "How to Prepare for Your Interior Consultation",
+        "category": "Guides",
+        "image": "project-15",
+        "excerpt": "Simple steps that help us design faster and closer to what you want.",
+        "body": [
+          "Bring floor plans if you have them, photos of the space, and a sense of budget and must-haves. Note how each room is used today — and what frustrates you. That clarity helps us propose solutions that fit real life."
+        ],
+        "related": [
+          "/contact/"
+        ]
+      }
+    ],
+    "gallery": {
+      "items": [
+        {
+          "id": "project-01",
+          "image": "project-01",
+          "category": "dining",
+          "caption": "Crockery unit & display shelving",
+          "featured": true
+        },
+        {
+          "id": "project-03",
+          "image": "project-03",
+          "category": "living",
+          "caption": "Concrete feature wall living room",
+          "featured": true
+        },
+        {
+          "id": "project-04",
+          "image": "project-04",
+          "category": "kitchen",
+          "caption": "Tall storage & appliance bay",
+          "featured": true
+        },
+        {
+          "id": "project-05",
+          "image": "project-05",
+          "category": "bedroom",
+          "caption": "Wardrobe wall with window seat",
+          "featured": true
+        },
+        {
+          "id": "project-06",
+          "image": "project-06",
+          "category": "kitchen",
+          "caption": "Breakfast counter & framed opening",
+          "featured": true
+        },
+        {
+          "id": "project-07",
+          "image": "project-07",
+          "category": "wardrobe",
+          "caption": "Dressing unit & wardrobe",
+          "featured": true
+        },
+        {
+          "id": "project-08",
+          "image": "project-08",
+          "category": "bedroom",
+          "caption": "Guest bedroom with corner study",
+          "featured": true
+        },
+        {
+          "id": "project-09",
+          "image": "project-09",
+          "category": "kitchen",
+          "caption": "L-shaped modular kitchen",
+          "featured": true
+        },
+        {
+          "id": "project-10",
+          "image": "project-10",
+          "category": "kitchen",
+          "caption": "Handleless modular kitchen",
+          "featured": true
+        },
+        {
+          "id": "project-11",
+          "image": "project-11",
+          "category": "bedroom",
+          "caption": "Sage wardrobe bedroom",
+          "featured": true
+        },
+        {
+          "id": "project-12",
+          "image": "project-12",
+          "category": "bath",
+          "caption": "Vanity space",
+          "featured": true
+        },
+        {
+          "id": "project-13",
+          "image": "project-13",
+          "category": "living",
+          "caption": "Living to dining through a walnut arch",
+          "featured": true
+        },
+        {
+          "id": "project-14",
+          "image": "project-14",
+          "category": "bedroom",
+          "caption": "Master bedroom & wardrobe",
+          "featured": true
+        },
+        {
+          "id": "project-15",
+          "image": "project-15",
+          "category": "dining",
+          "caption": "Dining with prayer niche",
+          "featured": true
+        }
+      ],
+      "categories": [
+        {
+          "id": "all",
+          "label": "All"
+        },
+        {
+          "id": "living",
+          "label": "Living Rooms"
+        },
+        {
+          "id": "kitchen",
+          "label": "Modular Kitchens"
+        },
+        {
+          "id": "bedroom",
+          "label": "Bedrooms"
+        },
+        {
+          "id": "dining",
+          "label": "Dining Areas"
+        },
+        {
+          "id": "wardrobe",
+          "label": "Wardrobes"
+        },
+        {
+          "id": "bath",
+          "label": "Vanity & Bath"
+        }
+      ]
+    },
+    "privacy": {
+      "updated": "July 2026",
+      "intro": "Swastam Interiors LLP (“we”, “us”) respects your privacy. This policy explains how we handle information you share through our website and enquiries.",
+      "sections": [
+        [
+          "1. Information we collect",
+          "When you contact us or subscribe, we may collect your name, phone number, email address, project details, and any message you send."
+        ],
+        [
+          "2. How we use information",
+          "We use your details to respond to enquiries, provide quotes, deliver services, and send updates you have requested (such as newsletter subscription)."
+        ],
+        [
+          "3. Sharing",
+          "We do not sell personal information. We may share data with service providers who help us operate the website or communicate with you, only as needed to perform those services."
+        ],
+        [
+          "4. Data security",
+          "We take reasonable steps to protect information against unauthorized access or misuse."
+        ],
+        [
+          "5. Your choices",
+          "You may ask us to update or remove your contact details by reaching out via our [Contact] page."
+        ],
+        [
+          "6. Contact",
+          "Swastam Interiors LLP, Edayar Industrial Area, Kochi – 683110. Questions about this policy: use the [Contact] page or call +91 98954 43222."
+        ]
+      ]
+    },
+    "terms": {
+      "updated": "July 2026",
+      "intro": "Welcome to the website of Swastam Interiors LLP (“Swastam”, “we”, “us”, or “our”). By accessing or using this website, you agree to these Terms & Conditions. If you do not agree, please do not use the site.",
+      "sections": [
+        [
+          "1. About us",
+          "Swastam Interiors LLP provides interior design, manufacturing, and installation services for residential and commercial projects. Our facility is located at Edayar Industrial Area, Kochi – 683110."
+        ],
+        [
+          "2. Use of this website",
+          "You may browse this website for information about our services, projects, and company. You agree to use the site only for lawful purposes and not to attempt to disrupt, scrape, or misuse our content, forms, or systems."
+        ],
+        [
+          "3. Enquiries and project discussions",
+          "Submitting a contact form, quote request, or message does not create a binding contract. Project scope, pricing, timelines, and deliverables are confirmed only through a written quotation, work order, or agreement issued by Swastam Interiors LLP."
+        ],
+        [
+          "4. Intellectual property",
+          "All designs, drawings, photographs, logos, text, and other materials on this website are owned by or licensed to Swastam Interiors LLP unless otherwise stated. You may not copy, reproduce, distribute, or use them for commercial purposes without our prior written consent."
+        ],
+        [
+          "5. Project images and portfolio",
+          "Project photos and descriptions are for illustration. Actual materials, finishes, and layouts for your project will be as agreed in your approved design and quotation. We may showcase completed work in our portfolio and marketing unless a client agreement states otherwise."
+        ],
+        [
+          "6. Accuracy of information",
+          "We aim to keep website content accurate and up to date, but we do not warrant that all information is complete or error-free. Service details, availability, and offerings may change without notice."
+        ],
+        [
+          "7. Third-party links",
+          "This website may link to third-party sites (for example social media or maps). We are not responsible for the content, policies, or practices of those sites."
+        ],
+        [
+          "8. Limitation of liability",
+          "To the fullest extent permitted by law, Swastam Interiors LLP is not liable for any indirect, incidental, or consequential loss arising from your use of this website. Nothing in these terms limits liability that cannot be excluded under applicable law."
+        ],
+        [
+          "9. Privacy",
+          "Personal information you share through forms or communications is handled as described in our [Privacy Policy]."
+        ],
+        [
+          "10. Changes to these terms",
+          "We may update these Terms & Conditions from time to time. The revised version will be posted on this page with an updated date. Continued use of the website after changes means you accept the updated terms."
+        ],
+        [
+          "11. Contact",
+          "For questions about these terms, contact us via the [Contact] page or at our Kochi facility: Edayar Industrial Area, Kochi – 683110."
+        ]
+      ]
+    }
+  },
+  "pageTitles": {
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "manufacturing": "Manufacturing",
+    "gallery": "Gallery",
+    "blogs": "Journal",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "careers": "Careers",
+    "testimonials": "Testimonials",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  },
+  "imageAlts": {
+    "project-01": "Dining-side crockery unit with lit glass shutters, walnut open shelving and a sage lower cabinet",
+    "project-03": "Living room with a concrete-finish TV feature wall, floating walnut media console and marble coffee table",
+    "project-04": "Kitchen tall unit in champagne lacquer with an integrated refrigerator bay and walnut trim",
+    "project-05": "Bedroom with full-height ivory wardrobes, a lit study niche and a walnut window seat",
+    "project-06": "Walnut-framed kitchen entrance with a fluted breakfast counter and open display shelves",
+    "project-07": "Dressing area with an ivory wardrobe, lit open shelves and a floating walnut dresser",
+    "project-08": "Calm guest bedroom with a corner floating study desk, roman blinds and a woven headboard",
+    "project-09": "L-shaped modular kitchen with ivory base units, walnut wall cabinets and under-cabinet lighting",
+    "project-10": "Modular kitchen with handleless ivory cabinets, walnut overheads and lit open spice shelving",
+    "project-11": "Bedroom with sage-green wardrobe shutters, walnut frames and a padded headboard",
+    "project-12": "Semi-outdoor vanity with a floating cabinet, vessel basin and round mirror beside a garden strip",
+    "project-13": "Open living and dining space framed by a walnut arch with lit display shelving",
+    "project-14": "Master bedroom with a window seat, overhead storage and a full-height grey-green wardrobe",
+    "project-15": "Dining area with a marble table, prayer niche and view through to the living room"
+  }
+}
